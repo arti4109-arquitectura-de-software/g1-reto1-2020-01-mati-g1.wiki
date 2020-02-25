@@ -1,0 +1,1 @@
+Aquí se plasman los modelos que definen la arquitectura propuesta.
