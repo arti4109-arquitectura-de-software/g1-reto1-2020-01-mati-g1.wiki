@@ -1,4 +1,5 @@
-# Tianguix Motor de emparejamiento `PoC Modelo de Actores`
+# Tianguix Motor de emparejamiento 
+# `PoC Modelo de Actores`
 ## Descripción
 En este experimento se espera determinar la capacidad del modelo de actores para soportar un alto nivel de concurrencia. Esto con el fin de obtener datos cuantitavivos que ayuden a encontrar que tácticas de desempeño son las más adecuadas para logar la carga propuesta.
 
