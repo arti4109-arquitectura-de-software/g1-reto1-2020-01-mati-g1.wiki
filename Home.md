@@ -35,7 +35,7 @@ probar puntualmente el Modelo de Actores, con el fin de determinar si bajo un am
 las ordenes con tiempos de respuesta de no máximo 100 ms, permitiendo pasar de 300.000 TPS a 500.000 TPS, el siguiente
 diagrama de componentes describe el diseño asociado al experimento:
 
-![Diagrama no disponible](docs/Diagrama_de_componentes(emparejador-experimento).svg).svg "Diagrama de componentes")
+![Diagrama no disponible](https://github.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/blob/master/docs/Diagrama_de_componentes(emparejador-experimento).svg "Diagrama de componentes")
 
 ## Resultados Esperados
 
