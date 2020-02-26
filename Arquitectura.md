@@ -1,8 +1,7 @@
 Aquí se plasman los modelos que definen la arquitectura propuesta.
 # Iteracion 1
 ## Contexto
-![Context](https://raw.githubusercontent.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/master/docs/context.svg)
-
+![](https://raw.githubusercontent.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/master/docs/context.svg)
 En el diagrama se plasman cinco actores principales 
 * Vendedor (Genera ordenes de venta) .
 * Comprador (Genera órdenes de compra).
