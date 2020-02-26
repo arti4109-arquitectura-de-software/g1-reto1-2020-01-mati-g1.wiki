@@ -24,7 +24,7 @@ si las decisiones tomadas nos ayudarán a favorecer la escalabilidad asociada al
 Como se mencionó en el apartado inmediatamente anterior, el experimento gira en torno al **Motor de Emparejamiento**,
 cuya composición interna se detalla en el siguiente diagrama de componentes:
 
-![Diagrama no disponible](docs/Diagrama_de_componentes_(emparejador).svg "Diagrama de componentes")
+![Diagrama no disponible](https://github.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/blob/master/docs/Diagrama_de_componentes_(emparejador).svg "Diagrama de componentes")
 
 ## Diseño del experimento
 
