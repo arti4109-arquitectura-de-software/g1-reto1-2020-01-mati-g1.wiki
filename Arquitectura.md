@@ -1,7 +1,7 @@
 Aquí se plasman los modelos que definen la arquitectura propuesta.
 # Iteracion 1
 ## Contexto
-![Context](https://raw.githubusercontent.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/master/diagrmas/context.svg)
+![Context](https://raw.githubusercontent.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/master/docs/context.svg)
 
 En el diagrama se plasman cinco actores principales 
 * Vendedor (Genera ordenes de venta) .
@@ -28,7 +28,7 @@ Por fuera del alcance se encuentran
 # Iteración 2
 ## Vista Funcional
 
-![Components diagram loop 1](https://raw.githubusercontent.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/master/diagrmas/COMPONENTS_I1.svg)
+![Components diagram loop 1](https://raw.githubusercontent.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/master/docs/COMPONENTS_I1.svg)
 
 Aplicando una arquitectura orientada a eventos, en el diagrama se puede identificar como componente principal un bus de eventos encargado de recibir los hechos ocurridos sobre una orden de compra/venta y notificarle a los componentes interesados para que realicen el procesamiento que les compete. 
 
@@ -41,7 +41,7 @@ El receptor de ordenes se encarga de generar un identificador que hace las veces
 EL servidor de mensajería es un componente externo a Tianguix y se encarga de enviar la notificación al cliente final
 
 ## Vista Despligue
-![Deployment diagram](https://raw.githubusercontent.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/master/diagrmas/DEPLOYMENT_I1.svg)
+![Deployment diagram](https://raw.githubusercontent.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/master/docs/DEPLOYMENT_I1.svg)
 
 En el diagrama se puede observar el despliegue de los componentes descritos en el diagrama de componentes.
 
@@ -51,7 +51,7 @@ El emparejador, la base de datos se encuentran desplegadas en la misma maquina c
 
 ## Vista Concurrencia
 ### Diagrama de despliegue
-![Concurrency diagram](https://raw.githubusercontent.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/master/diagrmas/concurrency_I1.svg)
+![Concurrency diagram](https://raw.githubusercontent.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/master/docs/concurrency_I1.svg)
 
 En el diagrama se puede observar el comportamiento de ejecución de los componentes.
 
@@ -59,13 +59,13 @@ El motor de analítica, receptor de ordenes, emparejador y notificador, se plant
 
 La cola de mensajería y base de datos se ejecutan en un único proceso para cada una, para mantener la consistencia de los datos.
 ### Diagrama de estado
-![](https://raw.githubusercontent.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/master/diagrmas/estados_I1.svg)
+![](https://raw.githubusercontent.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/master/docs/estados_I1.svg)
 
 Una orden de compra o venta en Tianguix, pasaría por tres estados: Recibida, Almacenada y Emparejada. La transición en el primer cambio de estado (recibida-almacenada) hace referencia al proceso de recepción de la orden por parte del sistema, y la transición al último estado (almacenada-emparejada) corresponde al momento final cuando la orden ha sido emparejada.
 
 # Iteración 3
 ## Vista Funcional
-![](https://github.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/raw/master/diagrmas/Diagrama_de_componentes_(emparejador).svg)
+![](https://github.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/raw/master/docs/Diagrama_de_componentes_(emparejador).svg)
 
 El motor de emparejamiento fue diseñado siguiendo un estilo de arquitectura dirigida por eventos, puntualmente una implementación basada en el modelo de actores, lo anterior con el fin de poder soportar alta concurrencia.
 
