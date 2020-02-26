@@ -49,6 +49,7 @@ El receptor de ordenes, el motor de analítica, la cola de mensajería y el noti
 El emparejador, la base de datos se encuentran desplegadas en la misma maquina con el fin de reducir latencia en la comunicación de los componentes al no tener que hacer saltos de red.
 
 ## Vista Concurrencia
+### Diagrama de despliegue
 ![Concurrency diagram](https://raw.githubusercontent.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/master/diagrmas/concurrency_I1.svg)
 
 En el diagrama se puede observar el comportamiento de ejecución de los componentes.
@@ -56,4 +57,7 @@ En el diagrama se puede observar el comportamiento de ejecución de los componen
 El motor de analítica, receptor de ordenes, emparejador y notificador, se plantean que corran entre 1 o 3 procesos con el fin de tener la capacidad todo el volumen de carga acordada.
 
 La cola de mensajería y base de datos se ejecutan en un único proceso para cada una, para mantener la consistencia de los datos.
+### Diagrama de estado
+![](https://raw.githubusercontent.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/master/diagrmas/estados_I1.svg)
 
+Una orden de compra o venta en Tianguix, pasaría por tres estados: Recibida, Almacenada y Emparejada. La transición en el primer cambio de estado (recibida-almacenada) hace referencia al proceso de recepción de la orden por parte del sistema, y la transición al último estado (almacenada-emparejada) corresponde al momento final cuando la orden ha sido emparejada.
