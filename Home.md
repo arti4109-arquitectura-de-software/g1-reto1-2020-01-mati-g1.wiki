@@ -48,4 +48,4 @@ diagrama de componentes describe el diseño asociado al experimento:
 - [Akka](http://https://akka.io/) para la implementación del modelo de actores
 - [Predator](https://github.com/Zooz/predator) para la ejecución de las pruebas de carga
 
-1. [Arquitectura](https://github.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/wiki/Arquitectura)
+# [Arquitectura](https://github.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/wiki/Arquitectura)
