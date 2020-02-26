@@ -1,4 +1,5 @@
 Aquí se plasman los modelos que definen la arquitectura propuesta.
+# Iteracion 1
 ## Contexto
 ![Context](https://raw.githubusercontent.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/master/diagrmas/context.svg)
 
@@ -24,7 +25,7 @@ Por fuera del alcance se encuentran
 * Settlement
 * Servidor de mensajería
 
-
+# Iteración 2
 ## Vista Funcional
 
 ![Components diagram loop 1](https://raw.githubusercontent.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/master/diagrmas/COMPONENTS_I1.svg)
@@ -61,3 +62,17 @@ La cola de mensajería y base de datos se ejecutan en un único proceso para cad
 ![](https://raw.githubusercontent.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/master/diagrmas/estados_I1.svg)
 
 Una orden de compra o venta en Tianguix, pasaría por tres estados: Recibida, Almacenada y Emparejada. La transición en el primer cambio de estado (recibida-almacenada) hace referencia al proceso de recepción de la orden por parte del sistema, y la transición al último estado (almacenada-emparejada) corresponde al momento final cuando la orden ha sido emparejada.
+
+# Iteración 3
+## Vista Funcional
+![](https://github.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/raw/master/diagrmas/Diagrama_de_componentes_(emparejador).svg)
+
+El motor de emparejamiento fue diseñado siguiendo un estilo de arquitectura dirigida por eventos, puntualmente una implementación basada en el modelo de actores, lo anterior con el fin de poder soportar alta concurrencia.
+
+El flujo de trabajo del motor de emparejamiento arranca cuando el motor recibe un evento de la cola de mensajería que srive como columna vertebral de Tianguix, una vez el el evento llega, comienza a ser procesado por un conjunto de Actores que tienen una única responsabilidad:
+
+* Actor - Administrador de órdenes: recibir la orden, almacenarla y generar un evento de “compra guardada” o “venta guardada”
+* Actor - Comprador: recibe una “compra guardada” y obtiene las ventas candidatas a satisfacer la compra, generando un evento con las ofertas de venta obtenidas
+* Actor - Vendedor: recibe una “venta guardada” y obtiene las ordenes de compra que pueden satisfacer esa solicitud de venta, generando un evento con las compras candidatas
+* Actor - Emparejador: recibe la orden inicial y los candidatos que pueden satisfacer la orden, si existe un match, genera un evento de match para que sea notificado
+* Actor - Notificador: recibe eventos de match, para comunicarlos a la cola de mensaría con el fin de que el componente encargado de comunicarse con el servidor de mensajería envía la petición de notificación
