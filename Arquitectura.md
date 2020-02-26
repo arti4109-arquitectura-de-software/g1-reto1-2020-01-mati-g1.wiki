@@ -78,6 +78,6 @@ El flujo de trabajo del motor de emparejamiento arranca cuando el motor recibe u
 * Actor - Notificador: recibe eventos de match, para comunicarlos a la cola de mensaría con el fin de que el componente encargado de comunicarse con el servidor de mensajería envía la petición de notificación
 
 ## Vista de información
-![](https://github.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/raw/master/docs/actividades_emparejador.svg)
+![](https://raw.githubusercontent.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/master/docs/actividades_emparejador.svg)
 
 El diagrama de actividades anterior describe en profundidad cuál sería el flujo de comunicación entre los actores que se propusieron en el diagrama de componentes del Motor de Emparejamiento, con el fin de aclarar dudas relacionadas la implementación del motor
