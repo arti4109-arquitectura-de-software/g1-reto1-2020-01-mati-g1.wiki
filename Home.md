@@ -9,7 +9,7 @@ a la escalabilidad y latencia de **Tianguix**.
 A continuación se detalla el ASR que se pretende satisfacer con la arquitectura que se diseñó, con motivo
 de dar contexto sobre las motivaciones que nos llevaron a tomar las decisiones de diseño.
 
-![ASR no disponible](docs/asr.png "ASR")
+![ASR no disponible](https://github.com/arti4109-arquitectura-de-software/g1-reto1-2020-01-mati-g1/blob/master/docs/ASR.png "ASR")
 
 ## Descripción del experimento
 
